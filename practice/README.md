@@ -220,7 +220,10 @@ python -m pytest -m integration -v
 ```powershell
 python -m pytest -m negative -v
 ```
-
+## headed mood ui test
+```powershell
+ python -m pytest UI_Automation/tests/test_forms.py -v --headed   
+```
 ## 8. Test Scenarios Covered
 
 ### A. UI Automation
